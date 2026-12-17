@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" font-family="Inter Tight, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9ecf2"/><stop offset="1" stop-color="#d6dbe6"/></linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="24" stdDeviation="26" flood-color="#1a2340" flood-opacity=".22"/></filter>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2ec4b6" stop-opacity=".35"/><stop offset="1" stop-color="#2ec4b6" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <g transform="translate(110 120)" filter="url(#sh)">
+    <rect width="980" height="660" rx="22" fill="#fff"/>
+    <rect width="200" height="660" rx="22" fill="#0f172a"/><rect x="178" width="22" height="660" fill="#0f172a"/>
+    <rect x="28" y="30" width="34" height="34" rx="10" fill="#2ec4b6"/><text x="74" y="54" font-size="18" font-weight="700" fill="#fff">Vessel</text>
+    <g font-size="14" fill="#94a3b8"><rect x="16" y="98" width="168" height="40" rx="10" fill="#1e293b"/><text x="44" y="123" fill="#fff">Overview</text><text x="44" y="170">Fleet</text><text x="44" y="210">Shipments</text><text x="44" y="250">Routes</text><text x="44" y="290">Reports</text><text x="44" y="330">Settings</text></g>
+    <text x="236" y="62" font-size="26" font-weight="700" fill="#0f172a" letter-spacing="-1">Operations overview</text>
+    <rect x="770" y="36" width="180" height="38" rx="19" fill="#f1f5f9"/><text x="792" y="60" font-size="13" fill="#64748b">Last 7 days ▾</text>
+    <g font-size="13" fill="#64748b">
+      <rect x="236" y="96" width="166" height="104" rx="14" fill="#f8fafc" stroke="#e2e8f0"/><text x="256" y="126">Active vessels</text><text x="256" y="172" font-size="32" font-weight="700" fill="#0f172a">248</text>
+      <rect x="418" y="96" width="166" height="104" rx="14" fill="#f8fafc" stroke="#e2e8f0"/><text x="438" y="126">On-time rate</text><text x="438" y="172" font-size="32" font-weight="700" fill="#0f172a">96.4%</text>
+      <rect x="600" y="96" width="166" height="104" rx="14" fill="#f8fafc" stroke="#e2e8f0"/><text x="620" y="126">In transit</text><text x="620" y="172" font-size="32" font-weight="700" fill="#0f172a">1,842</text>
+      <rect x="782" y="96" width="168" height="104" rx="14" fill="#0f172a"/><text x="802" y="126" fill="#94a3b8">Alerts</text><text x="802" y="172" font-size="32" font-weight="700" fill="#2ec4b6">3</text>
+    </g>
+    <rect x="236" y="220" width="460" height="410" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="256" y="252" font-size="15" font-weight="700" fill="#0f172a">Throughput</text>
+    <g stroke="#e2e8f0"><line x1="256" y1="320" x2="676" y2="320"/><line x1="256" y1="400" x2="676" y2="400"/><line x1="256" y1="480" x2="676" y2="480"/><line x1="256" y1="560" x2="676" y2="560"/></g>
+    <path d="M256 520 C300 500 320 440 370 450 S440 380 490 400 560 330 610 340 650 290 676 280 V600 H256Z" fill="url(#area)"/>
+    <path d="M256 520 C300 500 320 440 370 450 S440 380 490 400 560 330 610 340 650 290 676 280" fill="none" stroke="#2ec4b6" stroke-width="3"/>
+    <path d="M256 560 C310 540 340 520 390 530 S470 480 520 490 600 450 676 440" fill="none" stroke="#5b4bff" stroke-width="3" stroke-dasharray="6 8"/>
+    <rect x="716" y="220" width="234" height="410" rx="14" fill="#0f172a"/>
+    <text x="736" y="252" font-size="15" font-weight="700" fill="#fff">Live map</text>
+    <g fill="none" stroke="#1e293b" stroke-width="2"><path d="M730 330 Q800 300 860 340 T940 320"/><path d="M730 420 Q790 380 850 430 T940 410"/><path d="M730 510 Q810 470 870 520 T940 500"/></g>
+    <path d="M760 560 C800 480 820 420 880 380 S920 300 930 280" fill="none" stroke="#2ec4b6" stroke-width="2.5" stroke-dasharray="4 6"/>
+    <circle cx="760" cy="560" r="7" fill="#fff"/><circle cx="880" cy="380" r="10" fill="#2ec4b6"/><circle cx="880" cy="380" r="22" fill="#2ec4b6" fill-opacity=".2"/><circle cx="930" cy="280" r="7" fill="#c6f432"/>
+    <rect x="736" y="580" width="194" height="34" rx="10" fill="#1e293b"/><text x="752" y="602" font-size="12" fill="#94a3b8">MSC Aurelia · ETA 14:20</text>
+  </g>
+</svg>
