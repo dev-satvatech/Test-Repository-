@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" font-family="Inter Tight, Helvetica, Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="24" stdDeviation="24" flood-color="#3b2418" flood-opacity=".25"/></filter>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e6c9ad"/><stop offset=".5" stop-color="#c99e7c"/><stop offset="1" stop-color="#8f6248"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="#efe6da"/>
+  <circle cx="980" cy="160" r="260" fill="#e6d6c3"/>
+  <!-- logo card -->
+  <g transform="translate(110 120)" filter="url(#sh)">
+    <rect width="460" height="580" rx="10" fill="#2b1d16"/>
+    <text x="230" y="300" text-anchor="middle" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="96" fill="#efe6da">Maison</text>
+    <text x="230" y="372" text-anchor="middle" font-size="40" font-weight="300" letter-spacing="28" fill="#efe6da">ORA</text>
+    <line x1="170" y1="420" x2="290" y2="420" stroke="#c99e7c"/>
+    <text x="230" y="452" text-anchor="middle" font-size="13" letter-spacing="6" fill="#c99e7c">PORTO · EST. 2019</text>
+  </g>
+  <!-- product page -->
+  <g transform="translate(620 180)" filter="url(#sh)">
+    <rect width="470" height="600" rx="10" fill="#fbf8f3"/>
+    <text x="30" y="46" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="24" fill="#2b1d16">Maison Ora</text>
+    <g fill="#2b1d16"><rect x="370" y="34" width="26" height="2"/><rect x="370" y="42" width="26" height="2"/><circle cx="430" cy="39" r="9" fill="none" stroke="#2b1d16" stroke-width="2"/></g>
+    <rect x="30" y="74" width="410" height="330" rx="6" fill="url(#silk)"/>
+    <path d="M150 404 C170 300 190 200 235 120 C280 200 300 300 320 404Z" fill="#2b1d16" fill-opacity=".15"/>
+    <path d="M190 404 C200 320 215 240 235 160 C255 240 270 320 280 404Z" fill="#fbf8f3" fill-opacity=".18"/>
+    <text x="30" y="444" font-size="12" letter-spacing="3" fill="#8f6248">NEW SEASON</text>
+    <text x="30" y="480" font-family="Instrument Serif, Georgia, serif" font-size="32" fill="#2b1d16">Linen Wrap Dress</text>
+    <text x="440" y="480" text-anchor="end" font-size="20" fill="#2b1d16">€240</text>
+    <g><circle cx="42" cy="516" r="12" fill="#c99e7c"/><circle cx="74" cy="516" r="12" fill="#2b1d16"/><circle cx="106" cy="516" r="12" fill="#e6d6c3" stroke="#c9b8a4"/></g>
+    <rect x="30" y="546" width="410" height="34" rx="2" fill="#2b1d16"/><text x="235" y="568" text-anchor="middle" font-size="12" letter-spacing="3" fill="#fbf8f3">ADD TO BAG</text>
+  </g>
+  <!-- swatches -->
+  <g transform="translate(110 740)" font-size="12" letter-spacing="2" fill="#2b1d16">
+    <rect width="96" height="60" fill="#2b1d16"/><rect x="104" width="96" height="60" fill="#8f6248"/><rect x="208" width="96" height="60" fill="#c99e7c"/><rect x="312" width="96" height="60" fill="#e6d6c3"/>
+  </g>
+</svg>
